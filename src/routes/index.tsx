@@ -60,7 +60,7 @@ const steps = [
   {
     icon: ShoppingBasket,
     title: "Escolha",
-    text: "Bebidas, lanches, mercearia, congelados e itens de limpeza nas prateleiras.",
+    text: "Bebidas, lanches, mercearia, congelados, itens de limpeza, de utilidade e de emergência nas prateleiras.",
   },
   {
     icon: ScanLine,
