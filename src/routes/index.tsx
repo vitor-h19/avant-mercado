@@ -40,8 +40,8 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const WHATSAPP_DISPLAY = "(34) 99134-8809";
-const WHATSAPP_URL = `https://wa.me/5534991348809?text=${encodeURIComponent(
+const WHATSAPP_DISPLAY = "(34) 99194-3804";
+const WHATSAPP_URL = `https://wa.me/5534991943804?text=${encodeURIComponent(
   "Olá! Quero saber mais sobre a Avant Mercado no meu condomínio.",
 )}`;
 
