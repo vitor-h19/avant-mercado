@@ -22,7 +22,7 @@ import { Button } from "@/components/ui/button";
 
 const TITLE = "Avant Mercado — mercado autônomo em container para condomínios";
 const DESCRIPTION =
-  "Mercado autônomo em container dentro do seu condomínio: compras a qualquer hora, sem filas e com pagamento pelo celular. Peça uma proposta.";
+  "Mercado autônomo em container dentro do seu condomínio: compras a qualquer hora, sem filas, com pagamento pelo celular e instalação sem custo para o condomínio. Peça uma proposta.";
 
 // The home route ships no og:image, so serve-time hosting can inject the
 // project's social preview (explicit og:image or latest screenshot).
@@ -76,6 +76,7 @@ const residentBenefits = [
 ];
 
 const condoBenefits = [
+  "Instalação sem custo para o condomínio",
   "Container pronto, sem obra nas áreas comuns",
   "Operação e reposição por conta da Avant",
   "Mais comodidade e valor para o condomínio",
@@ -129,8 +130,12 @@ function Index() {
               </span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-foreground/85">
-              A Avant instala um minimercado completo em container dentro do condomínio. Os
+              A Avant instala um mercado completo em container dentro do condomínio. Os
               moradores compram a qualquer hora, sem filas e sem sair de casa.
+            </p>
+            <p className="mt-4 flex items-center gap-2 font-semibold text-primary-glow">
+              <ShieldCheck className="size-5 shrink-0" aria-hidden />
+              Instalação sem custo para o condomínio.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button asChild variant="brand" size="xl">
@@ -232,7 +237,7 @@ function Index() {
               </h2>
               <p className="mt-5 text-lg text-muted-foreground">
                 Conte um pouco sobre o condomínio e nossa equipe entra em contato para apresentar
-                a proposta.
+                a proposta. Não cobramos pela instalação do mercado no condomínio.
               </p>
               <p className="mt-8 flex items-start gap-3 text-sm text-muted-foreground">
                 <ShieldCheck className="mt-0.5 size-5 shrink-0 text-primary-glow" aria-hidden />
