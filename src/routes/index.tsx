@@ -65,7 +65,7 @@ const steps = [
   {
     icon: ScanLine,
     title: "Pague",
-    text: "É só passar os produtos no autoatendimento e pagar em segundos.",
+    text: "É só passar os produtos no autoatendimento e pagar em segundos, no cartão ou Pix.",
   },
 ];
 
