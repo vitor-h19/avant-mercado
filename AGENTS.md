@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Public forms submit through a `createServerFn` in `src/lib/*.functions.ts` whose logic lives in a sibling `*.server.ts`; rows are inserted with the service-role client and the table has RLS on with no visitor policies. Why: visitors must never read stored leads.
+- The site is dark-only: brand tokens live in `:root` of `src/styles.css`. Why: the logo artwork has a black background.
