@@ -105,10 +105,10 @@ function Index() {
             height={900}
             className="absolute inset-0 -z-20 size-full object-cover object-[70%_center]"
           />
-          <div className="absolute inset-0 -z-10 bg-linear-to-r from-background via-background/80 to-background/10" />
+          <div className="absolute inset-0 -z-10 bg-linear-to-r from-background via-background/60 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-linear-to-t from-background to-transparent" />
 
-          <div className="mx-auto flex min-h-[calc(100svh-4rem)] max-w-6xl flex-col justify-center px-5 py-20">
+          <div className="mx-auto flex min-h-[min(calc(100svh-4rem),50rem)] max-w-6xl flex-col justify-center px-5 py-20">
             <p className="mb-5 inline-flex w-fit items-center gap-2 rounded-full border border-primary-glow/50 bg-primary/20 px-4 py-1.5 text-xs font-semibold tracking-widest uppercase">
               <Sparkles className="size-3.5" aria-hidden />
               Mercado autônomo em container
