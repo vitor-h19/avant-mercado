@@ -3,6 +3,7 @@ import {
   Building2,
   Clock,
   DoorOpen,
+  MessageCircle,
   ScanLine,
   ShieldCheck,
   ShoppingBasket,
@@ -11,9 +12,11 @@ import {
 } from "lucide-react";
 
 import logo from "@/assets/avant-mercado-logo.webp.asset.json";
+import heroVideo from "@/assets/container-loop.mp4.asset.json";
 import heroImage from "@/assets/container-dusk.webp.asset.json";
 import interiorImage from "@/assets/market-interior.webp.asset.json";
 import checkoutImage from "@/assets/self-checkout.webp.asset.json";
+import { HeroVideo } from "@/components/site/HeroVideo";
 import { ProposalForm } from "@/components/site/ProposalForm";
 import { Button } from "@/components/ui/button";
 
@@ -36,6 +39,11 @@ export const Route = createFileRoute("/")({
   }),
   component: Index,
 });
+
+const WHATSAPP_DISPLAY = "(34) 99134-8809";
+const WHATSAPP_URL = `https://wa.me/5534991348809?text=${encodeURIComponent(
+  "Olá! Quero saber mais sobre a Avant Mercado no meu condomínio.",
+)}`;
 
 const highlights = [
   { icon: Clock, title: "Aberto 24 horas", text: "Todos os dias, inclusive feriados." },
@@ -105,6 +113,7 @@ function Index() {
             height={900}
             className="absolute inset-0 -z-20 size-full object-cover object-[70%_center]"
           />
+          <HeroVideo src={heroVideo.url} poster={heroImage.url} />
           <div className="absolute inset-0 -z-10 bg-linear-to-r from-background via-background/60 to-transparent" />
           <div className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-linear-to-t from-background to-transparent" />
 
@@ -229,11 +238,30 @@ function Index() {
                 <ShieldCheck className="mt-0.5 size-5 shrink-0 text-primary-glow" aria-hidden />
                 Seus dados são usados apenas para responder a este pedido.
               </p>
+              <div className="mt-10 border-t border-border pt-8">
+                <p className="text-sm text-muted-foreground">Prefere conversar agora?</p>
+                <Button asChild variant="whatsapp" size="xl" className="mt-3">
+                  <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+                    <MessageCircle aria-hidden />
+                    WhatsApp {WHATSAPP_DISPLAY}
+                  </a>
+                </Button>
+              </div>
             </div>
             <ProposalForm />
           </div>
         </section>
       </main>
+
+      <a
+        href={WHATSAPP_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Falar com a Avant Mercado pelo WhatsApp"
+        className="fixed right-5 bottom-5 z-50 flex size-14 items-center justify-center rounded-full bg-whatsapp text-whatsapp-foreground shadow-lg transition-transform hover:scale-105 focus-visible:ring-3 focus-visible:ring-ring focus-visible:outline-hidden"
+      >
+        <MessageCircle className="size-7" aria-hidden />
+      </a>
 
       <footer className="border-t border-border">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-5 py-10 sm:flex-row sm:items-center">

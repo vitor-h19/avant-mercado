@@ -33,6 +33,8 @@
   --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Exo 2", "Montserrat", ui-sans-serif, sans-serif;
   --color-primary-glow: var(--primary-glow);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -98,6 +100,8 @@
   --border: oklch(1 0 0 / 14%);
   --input: oklch(1 0 0 / 22%);
   --ring: oklch(0.72 0.25 315);
+  --whatsapp: oklch(0.74 0.19 150);
+  --whatsapp-foreground: oklch(0.16 0.04 150);
   --gradient-brand: linear-gradient(135deg, var(--primary-glow), var(--primary));
   --shadow-glow: 0 12px 40px -12px color-mix(in oklab, var(--primary-glow) 70%, transparent);
   --chart-1: oklch(0.646 0.222 41.116);
